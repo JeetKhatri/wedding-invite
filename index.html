@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>શુભ વિવાહ · જીત &amp; અવનિ</title>
+  <meta name="description" content="જીત અને અવનિના શુભ લગ્નનું સ્નેહભર્યું આમંત્રણ · 26 જાન્યુઆરી 2027, અમદાવાદ" />
+  <meta name="theme-color" content="#cfd9de" />
+  <meta property="og:title" content="શુભ વિવાહ · જીત &amp; અવનિ" />
+  <meta property="og:description" content="સ્નેહભર્યું આમંત્રણ · 26 જાન્યુઆરી 2027 · અમદાવાદ" />
+  <meta property="og:image" content="assets/cover-clean.jpg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Rasa:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Shared vector ornaments -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f3dc95"/><stop offset=".45" stop-color="#c9962f"/>
+        <stop offset=".6" stop-color="#8a5a12"/><stop offset="1" stop-color="#e2bd62"/>
+      </linearGradient>
+      <!-- scalloped (multifoil) jharokha arch, like the arch on the cover -->
+      <symbol id="cusp" viewBox="0 0 200 60" preserveAspectRatio="none">
+        <path d="M0 60V46Q6 32 20 32Q24 16 42 16Q50 4 66 6Q80 0 92 6L100 0L108 6Q120 0 134 6Q150 4 158 16Q176 16 180 32Q194 32 200 46V60Z"
+              fill="#fbf7ee" stroke="url(#goldGrad)" stroke-width="2.4" vector-effect="non-scaling-stroke"/>
+      </symbol>
+      <!-- small lotus used in dividers -->
+      <symbol id="lotus" viewBox="0 0 64 32">
+        <g fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linejoin="round">
+          <path d="M32 4C27 11 27 20 32 28C37 20 37 11 32 4Z"/>
+          <path d="M32 28C25 23 18 21 12 22C15 27 23 29 32 28Z"/>
+          <path d="M32 28C39 23 46 21 52 22C49 27 41 29 32 28Z"/>
+          <path d="M31 27C26 19 20 14 15 13C16 20 22 25 31 27Z"/>
+          <path d="M33 27C38 19 44 14 49 13C48 20 42 25 33 27Z"/>
+        </g>
+      </symbol>
+      <!-- flowering branch for the misty corners -->
+      <symbol id="branch" viewBox="0 0 240 240">
+        <path d="M-4 14C62 20 118 58 158 128C180 166 196 202 202 244" fill="none" stroke="#7f9273" stroke-width="2.2" stroke-linecap="round"/>
+        <g fill="#93a684" opacity=".85">
+          <ellipse cx="34" cy="22" rx="20" ry="7" transform="rotate(14 34 22)"/>
+          <ellipse cx="66" cy="44" rx="22" ry="7" transform="rotate(38 66 44)"/>
+          <ellipse cx="96" cy="64" rx="20" ry="7" transform="rotate(-20 96 64)"/>
+          <ellipse cx="118" cy="92" rx="22" ry="7" transform="rotate(52 118 92)"/>
+          <ellipse cx="144" cy="112" rx="20" ry="7" transform="rotate(-8 144 112)"/>
+          <ellipse cx="162" cy="146" rx="22" ry="7" transform="rotate(64 162 146)"/>
+          <ellipse cx="180" cy="176" rx="20" ry="7" transform="rotate(12 180 176)"/>
+        </g>
+        <g fill="#f2c6b4">
+          <circle cx="52" cy="22" r="7"/><circle cx="60" cy="28" r="7"/><circle cx="50" cy="35" r="7"/>
+          <circle cx="108" cy="70" r="8"/><circle cx="117" cy="77" r="8"/><circle cx="105" cy="84" r="8"/>
+          <circle cx="150" cy="128" r="7"/><circle cx="158" cy="135" r="7"/><circle cx="147" cy="141" r="7"/>
+        </g>
+        <g fill="#df9d84"><circle cx="54" cy="28" r="3"/><circle cx="110" cy="77" r="3.5"/><circle cx="152" cy="135" r="3"/></g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav" aria-label="Sections">
+    <img class="brand" src="assets/logo.png" alt="AJ">
+    <div class="nav-links">
+      <a href="#home" data-t="nHome"></a>
+      <a href="#events" data-t="nEvents"></a>
+      <a href="#venue" data-t="nVenue"></a>
+      <a href="#family" data-t="nFamily"></a>
+    </div>
+    <button class="lang" data-lang-toggle type="button" aria-label="Change language">EN</button>
+  </nav>
+
+  <button id="musicBtn" class="fab" title="Music" aria-label="Toggle music" hidden>♪</button>
+  <div id="petals" aria-hidden="true"></div>
+
+  <main>
+    <!-- ===== HERO: misty sky + palace arch ===== -->
+    <header class="hero" id="home">
+      <div class="sky" aria-hidden="true">
+        <span class="moon"></span>
+        <svg class="birds" viewBox="0 0 120 40"><g fill="none" stroke="#5b6b72" stroke-width="1.4" stroke-linecap="round">
+          <path d="M8 20q4-4 8 0q4-4 8 0"/><path d="M34 10q3-3 6 0q3-3 6 0"/><path d="M56 22q4-4 8 0q4-4 8 0"/>
+          <path d="M84 12q3-3 6 0q3-3 6 0"/><path d="M100 26q3-3 6 0q3-3 6 0"/></g></svg>
+      </div>
+      <svg class="flora tl" aria-hidden="true"><use href="#branch"/></svg>
+      <svg class="flora tr" aria-hidden="true"><use href="#branch"/></svg>
+
+      <div class="hero-inner">
+        <div class="shlokas">
+          <span data-t="shloka1"></span>
+          <span data-t="shloka2"></span>
+        </div>
+        <img class="arch" src="assets/m-arch.jpg" alt="Ganesha in the palace arch" width="1070" height="940" />
+        <h1 class="shubh foil" data-t="shubhVivah"></h1>
+        <p class="hero-samvat" id="heroSamvat"></p>
+        <p class="hero-place" id="heroPlace"></p>
+        <div class="divider" aria-hidden="true"><svg><use href="#lotus"/></svg></div>
+        <p class="hero-guest" id="heroGuest" hidden></p>
+        <div class="couple">
+          <p class="who" id="groomName"></p>
+          <p class="amp" data-t="shubhLagan"></p>
+          <p class="who" id="brideName"></p>
+        </div>
+        <div class="row">
+          <a href="#events" class="btn" data-t="seeEvents"></a>
+          <a href="#venue" class="btn ghost" data-t="seeVenue"></a>
+        </div>
+      </div>
+    </header>
+    <div class="lotus-band" aria-hidden="true"></div>
+
+    <!-- ===== INVITATION TEXT ===== -->
+    <section class="section floor reveal" id="invite">
+      <div class="jh wide center">
+        <svg class="cusp" aria-hidden="true"><use href="#cusp"/></svg>
+        <div class="medallion"><img id="monogram" src="assets/logo.png" alt="AJ" /></div>
+        <p class="blessing" id="blessing"></p>
+        <div class="parents">
+          <div class="parent">
+            <p class="p-names" id="groomParents"></p>
+            <p class="p-rel" data-t="sonOf"></p>
+            <p class="p-child" id="groomChild"></p>
+          </div>
+          <div class="divider" aria-hidden="true"><svg><use href="#lotus"/></svg></div>
+          <div class="parent">
+            <p class="p-names" id="brideParents"></p>
+            <p class="p-rel" data-t="daughterOf"></p>
+            <p class="p-child" id="brideChild"></p>
+          </div>
+        </div>
+        <p class="invite-text" id="inviteText"></p>
+      </div>
+    </section>
+
+    <!-- elephant procession divider -->
+    <div class="procession" aria-hidden="true"><img src="assets/m-elephants.jpg" alt="" loading="lazy" width="1280" height="530" /></div>
+
+    <!-- ===== EVENTS ===== -->
+    <section class="section floor reveal" id="events">
+      <div class="center">
+        <p class="eyebrow" data-t="evEyebrow"></p>
+        <h2 class="foil" data-t="evTitle"></h2>
+        <div class="divider" aria-hidden="true"><svg><use href="#lotus"/></svg></div>
+      </div>
+      <div id="eventDays" class="jh-grid"></div>
+    </section>
+
+    <!-- ===== VENUE ===== -->
+    <section class="section mist reveal" id="venue">
+      <div class="center">
+        <p class="eyebrow" data-t="veEyebrow"></p>
+        <h2 class="foil" data-t="veTitle"></h2>
+      </div>
+      <div class="jh-grid" id="venueCards"></div>
+    </section>
+
+    <!-- ===== FAMILY ===== -->
+    <section class="section floor center reveal" id="family">
+      <p class="eyebrow" data-t="faEyebrow"></p>
+      <h2 class="foil" data-t="inviters"></h2>
+      <div class="hosts" id="hosts"></div>
+      <div class="divider" aria-hidden="true"><svg><use href="#lotus"/></svg></div>
+      <h3 class="sub-h" data-t="snehadhin"></h3>
+      <div class="kin" id="kin"></div>
+      <figure class="tahuko jh">
+        <svg class="cusp" aria-hidden="true"><use href="#cusp"/></svg>
+        <figcaption data-t="tahuko"></figcaption>
+        <blockquote id="tahukoText"></blockquote>
+        <p id="tahukoBy"></p>
+      </figure>
+    </section>
+
+  </main>
+
+  <div class="lotus-band" aria-hidden="true"></div>
+
+  <audio id="bgm" loop preload="none" src="assets/music.mp3"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
