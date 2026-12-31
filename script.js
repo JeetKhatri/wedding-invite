@@ -2,11 +2,12 @@
    EDIT THIS BLOCK — all invitation content lives here (Gujarati + English)
    ===================================================================== */
 const CONFIG = {
-  defaultLang: "gu",                          // "gu" or "en" (guests can switch; also ?lang=en)
+  defaultLang: "en",                          // "gu" or "en" (guests can switch; also ?lang=en)
   monogram: "AJ",
   groom: { gu: "જીત", en: "Jeet" },
   bride: { gu: "અવનિ", en: "Avani" },
-  weddingISO: "2027-01-26T18:15:00+05:30",    // countdown target: Hast Melap
+  countdownISO: "2027-01-25T08:00:00+05:30",  // countdown target: change this to adjust the timer
+  weddingISO: "2027-01-26T18:15:00+05:30",    // Hast Melap (used for the calendar entry)
   calendarStartISO: "2027-01-26T14:00:00+05:30", // calendar entry starts at Jaan Prasthan
   whatsappNumber: "919408510009",             // RSVP number (country code, no + or spaces). Please verify.
 
@@ -53,7 +54,7 @@ const CONFIG = {
   days: [
     {
       date: { gu: "સોમવાર · તા. ૨૫-૧-૨૦૨૭", en: "Monday · 25 January 2027" },
-      title: { gu: "સ્નેહબંધન પ્રસંગે માંગલિક કાર્યો", en: "Auspicious ceremonies" },
+      title: { gu: "સ્નેહબંધન પ્રસંગે માંગલિક કાર્યો", en: "Auspicious Events" },
       sub: { gu: "વિક્રમ સંવત ૨૦૮૩ ના પોષ વદ ચોથ", en: "Posh Vad Chauth · Vikram Samvat 2083" },
       venue: 0,
       events: [
@@ -100,12 +101,13 @@ const CONFIG = {
 /* Interface text (Gujarati / English) */
 const UI = {
   gu: {
+    tapTo: "ખોલવા", tapOpen: "ટેપ કરો",
     open: "આમંત્રણ ખોલો", nHome: "મુખ્ય", nEvents: "કાર્યક્રમ", nVenue: "સ્થળ", nFamily: "પરિવાર", nCard: "કંકોત્રી", nRsvp: "હાજરી",
     shloka1: "॥ શ્રી ગણેશાય નમઃ ॥", shloka2: "॥ ૐ માં ૐ ॥",
     shubhVivah: "॥ શુભ વિવાહ ॥", shubhLagan: "ના શુભ લગ્ન",
     seeEvents: "કાર્યક્રમ જુઓ", seeVenue: "સ્થળ અને નકશો",
     sonOf: "ના સુપુત્ર", daughterOf: "ની સુપુત્રી",
-    cdEyebrow: "શુભ ઘડી નજીક આવી રહી છે", cdTitle: "હસ્ત મેળાપ સુધીનો સમય",
+    cdEyebrow: "શુભ ઘડી નજીક આવી રહી છે", cdTitle: "માંગલિક કાર્યો સુધીનો સમય",
     days: "દિવસ", hours: "કલાક", mins: "મિનિટ", secs: "સેકન્ડ",
     addCal: "કૅલેન્ડરમાં ઉમેરો", share: "આમંત્રણ શેર કરો", copied: "✓ લિંક કૉપી થઈ",
     evEyebrow: "સ્નેહબંધન પ્રસંગે", evTitle: "માંગલિક કાર્યો",
@@ -117,20 +119,22 @@ const UI = {
     fName: "આપનું નામ", fCount: "કેટલા વ્યક્તિ", fAttend: "હાજરી", fYes: "આનંદથી પધારીશું", fNo: "દુઃખ સાથે આવી શકીશું નહીં",
     fMsg: "આશીર્વાદ / સંદેશ (વૈકલ્પિક)", fSend: "WhatsApp પર મોકલો",
     footLine: "આપની ઉપસ્થિતિ અમારા આનંદને બમણો કરશે.",
+    intro: "શ્રી ગૌતમભાઈ ખત્રી તથા અ.સૌ. અંજનાબેન ખત્રી તેમના સુપુત્ર જીતના માંગલિક કાર્યોમાં આપની ઉપસ્થિતિ અને આશીર્વાદ માટે સ્નેહભર્યું આમંત્રણ પાઠવે છે.",
     hello: "સ્નેહી શ્રી {n},", langBtn: "EN", title: "શુભ વિવાહ · {n}",
     rsvpYes: "નમસ્તે! હું {n} ({c} વ્યક્તિ). {g} અને {b} ના શુભ લગ્નમાં આનંદથી પધારીશું.",
     rsvpNo: "નમસ્તે! હું {n}. દુઃખ સાથે {g} અને {b} ના શુભ લગ્નમાં આવી શકીશું નહીં, પરંતુ અમારા આશીર્વાદ સદા સાથે છે."
   },
   en: {
+    tapTo: "Tap to", tapOpen: "Open",
     open: "Open the invitation", nHome: "Home", nEvents: "Events", nVenue: "Venue", nFamily: "Family", nCard: "Kankotri", nRsvp: "RSVP",
     shloka1: "॥ Shri Ganeshaya Namah ॥", shloka2: "॥ Om Maa Om ॥",
     shubhVivah: "Shubh Vivah", shubhLagan: "weds",
     seeEvents: "See the events", seeVenue: "Venue & map",
     sonOf: "their son", daughterOf: "their daughter",
-    cdEyebrow: "The auspicious hour draws near", cdTitle: "Time until Hast Melap",
+    cdEyebrow: "The auspicious hour draws near", cdTitle: "Time until Auspicious Events",
     days: "Days", hours: "Hours", mins: "Minutes", secs: "Seconds",
     addCal: "Add to calendar", share: "Share invitation", copied: "✓ Link copied",
-    evEyebrow: "On the joyous occasion", evTitle: "Auspicious ceremonies",
+    evEyebrow: "On the joyous occasion", evTitle: "Auspicious Events",
     veEyebrow: "How to reach us", veTitle: "Venue", veSub: "Scan the QR code or tap the button to open the map.",
     mapBtn: "↗ Get directions", scan: "Scan to open in Google Maps",
     faEyebrow: "With love", inviters: "Hosts", snehadhin: "With warm regards", tahuko: "Tahuko · little voices",
@@ -139,6 +143,7 @@ const UI = {
     fName: "Your name", fCount: "Number of guests", fAttend: "Attendance", fYes: "Joyfully attending", fNo: "Regretfully unable to attend",
     fMsg: "Blessings / message (optional)", fSend: "Send on WhatsApp",
     footLine: "Your presence will double our joy.",
+    intro: "Mr. Gautam Khatri & Mrs. Anjana Khatri cordially request the honour of your presence and blessings at the pre wedding Auspicious ceremonies of their beloved son Jeet.",
     hello: "Dear {n},", langBtn: "ગુ", title: "Shubh Vivah · {n}",
     rsvpYes: "Hello! This is {n} ({c} guest/s). We will joyfully attend the wedding of {g} and {b}.",
     rsvpNo: "Hello! This is {n}. We regret we can't attend the wedding of {g} and {b}, but our blessings are with you."
@@ -149,7 +154,7 @@ const UI = {
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const params = new URLSearchParams(location.search);
-const guest = (params.get("guest") || "").trim().slice(0, 60);
+const guest = (params.get("to") || params.get("guest") || "").trim().slice(0, 60);
 const wed = new Date(CONFIG.weddingISO);
 
 let lang = params.get("lang") || localStorage.getItem("lang") || CONFIG.defaultLang;
@@ -179,19 +184,8 @@ function render() {
     b.innerHTML = `<span class="flag">${FLAGS[lang]}</span><span class="lang-txt">${T("langBtn")}</span>`;
   });
 
-  $("#monogram").textContent = CONFIG.monogram;
-  $("#heroSamvat").textContent = L(CONFIG.samvat);
-  $("#heroPlace").textContent = L(CONFIG.place);
-  $("#groomName").textContent = chi(CONFIG.groom);
-  $("#brideName").textContent = chi(CONFIG.bride);
 
-  $("#blessing").textContent = L(CONFIG.blessing);
-  $("#groomParents").textContent = L(CONFIG.groomParents);
-  $("#brideParents").textContent = L(CONFIG.brideParents);
-  $("#groomChild").textContent = chi(CONFIG.groom);
-  $("#brideChild").textContent = chi(CONFIG.bride);
-  $("#inviteText").textContent = L(CONFIG.inviteText);
-
+  $("#heroIntro").textContent = T("intro");
   if (guest) {
     const hello = fill(T("hello"), { n: guest });
     $("#heroGuest").textContent = hello; $("#heroGuest").hidden = false;
@@ -237,6 +231,15 @@ function render() {
   $("#tahukoBy").textContent = "— " + L(CONFIG.tahuko.by);
 }
 
+/* ---------- Countdown ---------- */
+function tick() {
+  let s = Math.max(0, Math.floor((new Date(CONFIG.countdownISO) - Date.now()) / 1000));
+  const v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
+  ["cdD", "cdH", "cdM", "cdS"].forEach((id, i) => ($("#" + id).textContent = num(String(v[i]).padStart(2, "0"))));
+}
+tick();
+setInterval(tick, 1000);
+
 /* ---------- Calendar (.ics) ---------- */
 $("#calBtn")?.addEventListener("click", () => {
   const f = (d) => d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
@@ -270,10 +273,30 @@ $$("[data-lang-toggle]").forEach((b) => b.addEventListener("click", () => {
 
 /* ---------- Music ---------- */
 const bgm = $("#bgm"), mbtn = $("#musicBtn");
+const mtoast = $("#musicToast");
+let mtoastTimer;
+function musicToast(on) {
+  mtoast.textContent = on ? "Music on" : "Music off";
+  mtoast.classList.add("show");
+  clearTimeout(mtoastTimer);
+  mtoastTimer = setTimeout(() => mtoast.classList.remove("show"), 2000);
+}
 mbtn.onclick = () => {
-  if (bgm.paused) { bgm.play().then(() => mbtn.classList.add("playing")).catch(() => {}); }
-  else { bgm.pause(); mbtn.classList.remove("playing"); }
+  if (bgm.paused) { bgm.play().then(() => { mbtn.classList.add("playing"); musicToast(true); }).catch(() => {}); }
+  else { bgm.pause(); mbtn.classList.remove("playing"); musicToast(false); }
 };
+
+/* ---------- Tap to open ---------- */
+const tapGate = $("#tapGate");
+document.body.classList.add("locked");
+$("#tapBtn").addEventListener("click", () => {
+  tapGate.classList.add("opening");
+  document.body.classList.remove("locked");
+  scrollTo(0, 0);
+  // Start music if a file is available (browsers allow it after a tap)
+  bgm.play().then(() => { mbtn.hidden = false; mbtn.classList.add("playing"); }).catch(() => {});
+  setTimeout(() => tapGate.remove(), 1600);
+});
 
 /* ---------- Nav, reveal, petals ---------- */
 const nav = $("#nav");
